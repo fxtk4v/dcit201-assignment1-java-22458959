@@ -38,3 +38,38 @@ to run this question;
 - type these command line;
    javac *.java
    java VehicleTest
+
+copy of output;
+Reg: GA-4882-10  |  Capacity: 16  |  Route: Accra
+Fare: 24.0
+Reg: GT-2818-17  |  Capacity: 4  |  AC: true
+Fare: 45.0
+Reg: GR-125-20  |  Capacity: 35  |  Company Name: Metro Mass  |  WiFi: true
+Fare: 75.0
+
+*Class hieracy;
+      Vehicle
+      /  |   \
+Trotro  Taxi  IntercityBus
+                    |
+                  VipBus
+
+*Complier error from trying to Override getRegistrationNumber();
+Taxi.java:37: error: getRegistrationNumber() in Taxi cannot override getRegistrationNumber() in Vehicle
+    public String getRegistrationNumber(){
+                  ^
+  overridden method is final
+1 error
+
+* This error says that the getRegistrationNumber() method in the Vehicle class was created with the final keyword which prevents other classes from overriding the method.
+
+
+
+
+
+
+
+
+
+
+
