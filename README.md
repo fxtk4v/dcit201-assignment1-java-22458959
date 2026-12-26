@@ -32,3 +32,9 @@ Abigail's wallet: Abigail Yeboah (055****967) : 700.00
 *if the balance were not public other classes could easily change the value
 
 
+Q2: INHERITANCE
+to run this question;
+- open the terminal and navigate to The right path
+- type these command line;
+   javac *.java
+   java VehicleTest
