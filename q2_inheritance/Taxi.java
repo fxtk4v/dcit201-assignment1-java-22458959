@@ -25,7 +25,7 @@ public class Taxi extends Vehicle{
             return airConditionedCharge + super.calculateFare(km);
 
         }
-        
+            
     }
 
     @Override
@@ -33,5 +33,6 @@ public class Taxi extends Vehicle{
         return super.getDetails() + "  |  AC: " + airConditioned;
     }
 
+ 
 
 }
