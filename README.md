@@ -34,8 +34,8 @@ Abigail's wallet: Abigail Yeboah (055****967) : 700.00
 
 Q2: INHERITANCE
 to run this question;
-- open the terminal and navigate to The right path
-- type these command line;
+-open the terminal and navigate to The right path
+-type these command line;
    javac *.java
    java VehicleTest
 
@@ -61,9 +61,32 @@ Taxi.java:37: error: getRegistrationNumber() in Taxi cannot override getRegistra
   overridden method is final
 1 error
 
-* This error says that the getRegistrationNumber() method in the Vehicle class was created with the final keyword which prevents other classes from overriding the method.
+*This error says that the getRegistrationNumber() method in the Vehicle class was created with the final keyword which prevents other classes from overriding the method.
 
 
+Q3: POLYMORPHISM
+to run this question;
+-open the terminal and navigate to the right path
+-type these command lines;
+  java *.java
+  java PayrollTest
+
+copy of output;
+ID: 00015H  |  Name: Ama  |  Role: Hourly  |  Pay: GHS245.0
+ID: 00022C  |  Name: Philip  |  Role: Commission  |  Pay: GHS1836.0
+ID: 00097I  |  Name: Rahim  |  Role: Intern  |  Pay: GHS1200.0
+Total Payroll: 3281.0
+Bonus for Rahim: 120.0
+35% Bonus for Rahim: 420.0
+Ama's Hours Worked: 7.0
+Philip's Total Sales: 28
+Rahim's on a fixed amount.
+
+*Run-time polymorphism is shown by the `Employee[] employees2` array in `PayrollTest`. It holds `HourlyEmployee`, `CommissionEmployee`, and `Intern` objects. When `Payroll.totalPayroll()` calls `calculatePay()` on each `Employee` reference, Java runs the overridden method for that object's actual class. `Employee.toString()` also calls `getRole()` and `calculatePay()`, which dispatch to the actual employee object's implementations.
+
+*Compile-time polymorphism is shown by the overloaded `Payroll.calculateBonus()` methods: one accepts an `Employee`, and the other accepts an `Employee` and a percentage. The compiler selects which overload to call based on the method arguments, as seen in the two bonus calls in `PayrollTest`.
+
+*Each employee prints the correct role because `Employee.toString()` calls `getRole()`, and Java dynamically dispatches that call to the override belonging to the actual object (`HourlyEmployee`, `CommissionEmployee`, or `Intern`). The array's `Employee[]` type determines what references it can hold, but does not change the class of the objects or which overridden method runs.
 
 
 
