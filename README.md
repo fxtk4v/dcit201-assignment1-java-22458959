@@ -116,4 +116,8 @@ NotificationTest.java:27: error: Notification is abstract; cannot be instantiate
 
 
 
+I used Claude while doing this assignment. I used it in these ways;
+-explain what some questions were asking
+-explain Java concepts such as constants, inheritance, overloading and `instanceof`
+
 
