@@ -90,8 +90,29 @@ Rahim's on a fixed amount.
 
 
 
+Q4: ABSTRACTION
+to run this program;
+-open the terminal and navigate to the right path
+-type these command lines;
+  javac *.java
+  java NotificationTest
 
+copy of output;
+Channel: Email  |  Recipient: raymond01@gmail.com  |  Message: Account registration confirmati...  |  Cost: 0.0
+Invalid recipient
+Channel: SMS  |  Recipient: 0522308008  |  Message: Payment made for GHS 850.00 to ...  |  Cost: 0.05
+Total Cost: 0.05
 
+*Compiler error;
+NotificationTest.java:27: error: Notification is abstract; cannot be instantiated
+        Notification n = new Notification("0222219393", "hii howre you");
+                         ^
+1 error
+*I got this error because Notification is an abstract class and so they cannot be instantiated
+
+*Notification is an abstract class because it represents a general notification and provides shared fields, getters
+
+*Schedulable is an interface because scheduling is an optional ability rather than part of every notification's shared data or behavior
 
 
 
