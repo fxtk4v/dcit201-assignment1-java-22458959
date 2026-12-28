@@ -13,7 +13,7 @@ public class NotificationService {
         notifications.add(n);
     }
 
-    public double sendAll(){
+    public String sendAll(){
         double totalCost = 0.0;
 
         for(Notification n : notifications){
@@ -25,7 +25,7 @@ public class NotificationService {
             
         }
         
-        return totalCost;
+        return "Total Cost: " + totalCost;
     }
 
     public void scheduleAll(String dateTime){
