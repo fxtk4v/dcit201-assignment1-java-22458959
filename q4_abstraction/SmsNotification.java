@@ -20,7 +20,7 @@ public class SmsNotification extends Notification implements Schedulable{
 
     @Override
     public boolean isValidRecipient(){
-        if(getRecipient() == "0\\d{9}"){
+        if(getRecipient().matches("0\\d{9}")){
             return true;
         }
 
@@ -31,8 +31,8 @@ public class SmsNotification extends Notification implements Schedulable{
 
     @Override
     public double getCost(){
-        double cost = Math.ceil(getMessage().length() / 160);
-        return cost;
+        double numberOfCharactersToCharge = Math.ceil(getMessage().length() / 160);
+        return numberOfCharactersToCharge * 0.05 ;
     }
 
     @Override
